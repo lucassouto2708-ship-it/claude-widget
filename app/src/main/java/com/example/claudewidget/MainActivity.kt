@@ -1,3 +1,4 @@
+// Feliz Ano Novo!
 package com.example.claudewidget
 
 import android.app.Activity
